@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #101114;
+  --color-primary: #1C1D20;
+  --color-secondary: #4A4D57;
+  --color-accent: #00FFC4;
+  --color-customText: #F9F9F9;
+  --font-segoe: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Base styles */
+body {
+  background-color: var(--color-background);
+  color: var(--color-customText);
+  font-family: var(--font-segoe);
+}
